@@ -1,4 +1,11 @@
 # Nova-Points-Color-Rotate
+
+## Run the visual demo
+
+Serve the repository directory over HTTP (for example, `python3 -m http.server 8000`) and open `http://localhost:8000`. Use a WebGL-capable browser with network access: [script.js](script.js) loads Three.js 0.136.0 and OrbitControls from Skypack. Drag the scene to orbit; panning is intentionally disabled.
+
+The animation builds **50,000 points** on a spherical shell and **100,000** across a flattened outer field. [index.html](index.html) loads the module and text overlay; [main.css](main.css) positions that overlay. This is a visual demo, not a physical simulation of a nova.
+
 An attempt to show how to put points in formations, animate and color them. Also, to show how to use rotation.order to incline a rotating object.
 ## Deploy:
 https://nova-nasa-maagamed.netlify.app/
