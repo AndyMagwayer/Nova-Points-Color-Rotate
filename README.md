@@ -20,3 +20,7 @@ The 2018 outburst originated from a star system later dubbed V906 Carinae, which
 Fermi detected its first nova in 2010 and has observed 14 to date. Gamma rays — the highest-energy form of light — require processes that accelerate subatomic particles to extreme energies, which happens in shock waves. When these particles interact with each other and with other matter, they produce gamma rays. Because the gamma rays appear at about the same time as a nova's peak in visible light, astronomers concluded that shock waves play a more fundamental role in the explosion and its aftermath.
 
 The Fermi and BRITE data show flares in both wavelengths at about the same time, so they must share the same source — shock waves in the fast-moving debris.
+
+## Trace point color before changing the palette
+
+[`script.js`](script.js) mixes orange and violet using a clamped distance from the original point position, normalized by `(40, 10, 40)`. The later shift moves the point without recomputing that color from its animated position. For a palette-only edit, change the `mix` endpoints in `color_vertex`; leave the separate additive blending and edge fade controls unchanged.
