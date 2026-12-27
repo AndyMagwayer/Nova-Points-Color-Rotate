@@ -20,3 +20,7 @@ The 2018 outburst originated from a star system later dubbed V906 Carinae, which
 Fermi detected its first nova in 2010 and has observed 14 to date. Gamma rays — the highest-energy form of light — require processes that accelerate subatomic particles to extreme energies, which happens in shock waves. When these particles interact with each other and with other matter, they produce gamma rays. Because the gamma rays appear at about the same time as a nova's peak in visible light, astronomers concluded that shock waves play a more fundamental role in the explosion and its aftermath.
 
 The Fermi and BRITE data show flares in both wavelengths at about the same time, so they must share the same source — shock waves in the fast-moving debris.
+
+## Keep the text overlay legible on mobile
+
+The overlay in [main.css](main.css) uses `font-size: 20vh` and the unitless nonzero declaration `margin: 10`, which is invalid CSS. [index.html](index.html) also has no viewport meta tag. If preparing a phone-sized embed, set an explicit viewport and a valid margin such as `10px`, then inspect the text at narrow portrait and landscape dimensions. The point cloud itself is rendered in a separate canvas; changing point size will not fix clipped overlay text.
