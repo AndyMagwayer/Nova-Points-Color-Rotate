@@ -20,3 +20,7 @@ The 2018 outburst originated from a star system later dubbed V906 Carinae, which
 Fermi detected its first nova in 2010 and has observed 14 to date. Gamma rays — the highest-energy form of light — require processes that accelerate subatomic particles to extreme energies, which happens in shock waves. When these particles interact with each other and with other matter, they produce gamma rays. Because the gamma rays appear at about the same time as a nova's peak in visible light, astronomers concluded that shock waves play a more fundamental role in the explosion and its aftermath.
 
 The Fermi and BRITE data show flares in both wavelengths at about the same time, so they must share the same source — shock waves in the fast-moving debris.
+
+## Audit the shader substitutions on a Three.js upgrade
+
+[script.js](script.js) imports Three.js 0.136.0 and modifies the built-in PointsMaterial shaders through `onBeforeCompile`. The modifications are literal string replacements for shader declarations and include markers such as `gl_PointSize = size;`, `#include <color_vertex>` and `#include <begin_vertex>`. An upgrade can change a marker, leaving a replacement unapplied. In a future dependency migration, inspect the compiled shader and compare point sizes, colors and motion with the pinned version before changing the geometry. This is a source-derived compatibility check, not confirmation that later versions fail.
